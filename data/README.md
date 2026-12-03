@@ -1,4 +1,3 @@
-
 # Dataset
 
 ## Data Source
@@ -20,6 +19,18 @@ The original dataset is used as the input for the statistical analysis. Data pre
 ## Data License
 
 The dataset is listed on Kaggle under the **Community Data License Agreement – Sharing – Version 1.0 (CDLA-Sharing-1.0)**.
+
+## Data Access
+
+The dataset can be downloaded directly from the Kaggle source linked above.
+
+To reproduce the analysis:
+
+1. Download the original CSV file from Kaggle.
+2. Place it in the `data/` directory.
+3. Keep the original filename: `big_startup_secsees_dataset.csv`.
+
+The raw dataset is not redistributed in this repository.
 
 [Full license text](https://cdla.dev/sharing-1-0/)
 
