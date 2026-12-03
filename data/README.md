@@ -27,7 +27,7 @@ The dataset can be downloaded directly from the Kaggle source linked above.
 To reproduce the analysis:
 
 1. Download the original CSV file from Kaggle.
-2. Place it in the `data/` directory.
+2. Place the CSV file in the same directory as the Jupyter Notebook.
 3. Keep the original filename: `big_startup_secsees_dataset.csv`.
 
 The raw dataset is not redistributed in this repository.
