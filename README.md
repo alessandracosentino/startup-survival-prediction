@@ -1,4 +1,4 @@
-# Startup Survival Prediction: A Statistical Learning Approach
+# 📈 Startup Survival Prediction: A Statistical Learning Approach
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
@@ -6,7 +6,7 @@
 ![Statistical Learning](https://img.shields.io/badge/Statistical%20Learning-2C3E50)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-00897B)
 
-## Project Overview
+## 📌 Project Overview
 
 This project investigates the financial, structural, geographical and sector-specific factors associated with startup survival and failure through statistical learning and predictive modelling.
 
@@ -22,7 +22,7 @@ The analysis combines exploratory data analysis, statistical methods, feature en
 | [Jupyter Notebook](Statistical_Learning_Startup_Survival.ipynb) | Full Python implementation with code, statistical analysis and model outputs |
 | [Project Presentation](Statistical_Learning_Startup_Survival_Presentation.pdf) | Visual summary of the methodology, model performance and key findings |
 
-## Dataset
+## 📂 Dataset
 
 The analysis is based on the **Startup Success/Fail Dataset from Crunchbase**, available on Kaggle.
 
@@ -129,7 +129,7 @@ The following results were obtained on the held-out test set.
 
 The moderate performance gap between linear and non-linear models suggests that non-linear relationships and feature interactions contribute additional predictive information, although a substantial proportion of the signal is already captured by linear effects.
 
-## Key Findings
+## 💡 Key Findings
 
 The combined interpretation of Logistic Regression coefficients and Random Forest feature importances revealed several financial, structural, geographical and sector-specific patterns associated with startup survival and failure.
 
@@ -245,9 +245,9 @@ The results should therefore be interpreted as an exploratory risk assessment fr
 
 6. Open `Statistical_Learning_Startup_Survival.ipynb` and execute the cells sequentially.
 
-## Author
+## 👩‍💻 Author
 
 **Alessandra Cosentino**
 
-[LinkedIn](https://www.linkedin.com/in/alessandra-cosentino/) | [GitHub](https://github.com/alessandracosentino)
+🔗 [LinkedIn](https://www.linkedin.com/in/alessandra-cosentino/) | [GitHub](https://github.com/alessandracosentino)
 
